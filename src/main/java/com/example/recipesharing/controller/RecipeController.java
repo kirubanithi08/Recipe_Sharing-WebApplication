@@ -2,14 +2,16 @@ package com.example.recipesharing.controller;
 
 import com.example.recipesharing.model.Recipe;
 import com.example.recipesharing.service.RecipeService;
+import jakarta.validation.Valid;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.data.domain.Page;
 import org.springframework.data.domain.PageRequest;
+import org.springframework.data.domain.Pageable;
 import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.*;
 
-import javax.validation.Valid;
-import java.util.List;
+
+
 
 @RestController
 @RequestMapping("/api/recipes")
@@ -65,11 +67,16 @@ public class RecipeController {
 
 
     @GetMapping("/search")
-    public List<Recipe> search(
+    public Page<Recipe> search(
             @RequestParam(required = false) String title,
-            @RequestParam(required = false) String category) {
-        return recipeService.search(title, category);
+            @RequestParam(required = false) String category,
+            @RequestParam(defaultValue = "0") int page,
+            @RequestParam(defaultValue = "10") int size) {
+
+        Pageable pageable = PageRequest.of(page, size);
+        return recipeService.search(title, category, pageable);
     }
+
 
 
 }

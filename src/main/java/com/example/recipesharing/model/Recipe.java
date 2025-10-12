@@ -1,10 +1,13 @@
 package com.example.recipesharing.model;
 
-import javax.persistence.*;
-import javax.validation.constraints.NotNull;
+
 
 import com.fasterxml.jackson.annotation.JsonIgnoreProperties;
+import jakarta.persistence.*;
+import jakarta.validation.constraints.NotNull;
 import lombok.*;
+
+
 
 @Entity
 @Table(name = "recipes")
@@ -13,7 +16,8 @@ import lombok.*;
 @Getter
 @Setter
 public class Recipe {
-    @Id @GeneratedValue(strategy = GenerationType.IDENTITY)
+    @Id
+    @GeneratedValue(strategy = GenerationType.IDENTITY)
     private Long id;
     @NotNull(message = "Title is required")
     private String title;

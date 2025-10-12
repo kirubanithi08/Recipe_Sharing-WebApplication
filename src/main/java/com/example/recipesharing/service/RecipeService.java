@@ -1,9 +1,9 @@
 package com.example.recipesharing.service;
 
 import com.example.recipesharing.model.Recipe;
-import com.example.recipesharing.model.User;
+//import com.example.recipesharing.model.User;
 import com.example.recipesharing.repository.RecipeRepository;
-import com.example.recipesharing.repository.UserRepository;
+//import com.example.recipesharing.repository.UserRepository;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.data.domain.Page;
 import org.springframework.data.domain.Pageable;
@@ -18,8 +18,8 @@ public class RecipeService {
     @Autowired
     private RecipeRepository recipeRepository;
 
-    @Autowired
-    private UserRepository userRepository;
+//    @Autowired
+//    private UserRepository userRepository;
 
 //    public List<Recipe> findAll() {
 //        return recipeRepository.findAll();
@@ -39,11 +39,11 @@ public class RecipeService {
     }
 
     public Recipe create(Recipe recipe, Long authorId) {
-        if (authorId != null) {
-            User author = userRepository.findById(authorId)
-                    .orElseThrow(() -> new RuntimeException("Author not found"));
-            recipe.setAuthor(author);
-        }
+//        if (authorId != null) {
+//            User author = userRepository.findById(authorId)
+//                    .orElseThrow(() -> new RuntimeException("Author not found"));
+//            recipe.setAuthor(author);
+//        }
         return recipeRepository.save(recipe);
     }
 
