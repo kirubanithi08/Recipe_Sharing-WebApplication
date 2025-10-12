@@ -1,5 +1,3 @@
-package com.example.recipesharing.service;
-
 import com.example.recipesharing.model.Comment;
 import com.example.recipesharing.model.Recipe;
 import com.example.recipesharing.model.User;

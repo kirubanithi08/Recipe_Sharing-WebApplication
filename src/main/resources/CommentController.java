@@ -1,5 +1,3 @@
-package com.example.recipesharing.controller;
-
 import com.example.recipesharing.dto.CommentDTO;
 import com.example.recipesharing.model.Comment;
 import com.example.recipesharing.service.CommentService;

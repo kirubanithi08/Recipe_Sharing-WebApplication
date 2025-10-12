@@ -1,5 +1,3 @@
-package com.example.recipesharing.dto;
-
 public class JwtResponse {
     private String token;
     private String type = "Bearer";

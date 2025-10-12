@@ -1,5 +1,3 @@
-package com.example.recipesharing.model;
-
 import javax.persistence.*;
 
 @Entity

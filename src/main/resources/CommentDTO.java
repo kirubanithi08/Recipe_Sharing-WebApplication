@@ -1,5 +1,3 @@
-package com.example.recipesharing.dto;
-
 public class CommentDTO {
     private Long id;
     private String text;

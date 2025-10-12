@@ -1,5 +1,3 @@
-package com.example.recipesharing.controller;
-
 import com.example.recipesharing.dto.JwtResponse;
 import com.example.recipesharing.dto.LoginRequest;
 import com.example.recipesharing.dto.RegisterRequest;

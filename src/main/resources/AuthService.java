@@ -1,11 +1,10 @@
-package com.example.recipesharing.service;
-
 import com.example.recipesharing.dto.RegisterRequest;
 import com.example.recipesharing.model.User;
 import com.example.recipesharing.repository.UserRepository;
 import com.example.recipesharing.security.JwtUtil;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.security.authentication.*;
+import org.springframework.security.core.Authentication;
 import org.springframework.security.crypto.bcrypt.BCryptPasswordEncoder;
 import org.springframework.stereotype.Service;
 

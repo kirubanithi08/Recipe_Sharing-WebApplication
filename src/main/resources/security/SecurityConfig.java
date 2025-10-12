@@ -44,7 +44,7 @@ public class SecurityConfig {
             .and();
 
         http.authorizeRequests()
-            .antMatchers("/api/auth/**", "/h2-console/**").permitAll()
+            .antMatchers("/api/auth/**", "/h2-console/**", "/**/*.html", "/**/*.css", "/**/*.js").permitAll()
             .anyRequest().authenticated();
 
         // allow frames for h2 console
